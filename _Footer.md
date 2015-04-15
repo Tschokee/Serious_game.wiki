@@ -1,1 +1,1 @@
-Alap használati utasítás
+ 
